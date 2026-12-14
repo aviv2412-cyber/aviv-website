@@ -418,6 +418,22 @@ body.training-page{ --accent: #7C9CD6; --accent-light:#A9C1E6; --accent-dim:#3A4
 .video-card iframe{position:absolute; inset:0; width:100%; height:100%; border:0; display:block;}
 @media (max-width:980px){.video-grid{grid-template-columns:repeat(2,1fr);}}
 @media (max-width:560px){.video-grid{grid-template-columns:1fr; max-width:320px; margin:10px auto 0;}}
+
+.video-grid.wide{grid-template-columns:repeat(3,1fr);}
+.video-card.wide{aspect-ratio:16/9;}
+@media (max-width:980px){.video-grid.wide{grid-template-columns:1fr; max-width:640px; margin:10px auto 0;}}
+.lecture2{padding:44px 40px; display:grid; grid-template-columns:1.3fr 1fr; gap:40px; align-items:start;}
+.lecture2 h3{font-family:var(--serif); font-size:1.7rem; color:var(--white); margin-bottom:12px;}
+.lecture2 p{color:var(--gray); font-size:0.96rem; line-height:1.8;}
+.lecture2 ul{list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:14px;}
+.lecture2 li{color:var(--gray); font-size:0.94rem; line-height:1.6; padding-right:22px; position:relative;}
+.lecture2 li::before{content:""; position:absolute; right:0; top:.62em; width:8px; height:8px; border-radius:50%; background:var(--gold);}
+.lecture2 li b{color:var(--white);}
+@media (max-width:980px){.lecture2{grid-template-columns:1fr; padding:32px 26px;}}
+.cp-strip{display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; padding:26px 30px; border:1px solid var(--line); border-radius:var(--r-lg); background:rgba(255,255,255,0.02);}
+.cp-strip p{color:var(--gray); font-size:0.95rem; margin:0;}
+.cp-strip p b{color:var(--white);}
+.cp-strip a{color:var(--gold-light); font-weight:700; text-decoration:none; border-bottom:1px solid var(--gold-dim); padding-bottom:2px; white-space:nowrap;}
 </style>
 </head>
 <body style="background-color:#000000;">
@@ -816,6 +832,7 @@ body.training-page{ --accent: #7C9CD6; --accent-light:#A9C1E6; --accent-dim:#3A4
           <div class="meta-row">
             <div><span>קהל יעד</span><b>עובדים, מנהלים וצוותים בארגונים</b></div>
             <div><span>פורמט</span><b>הרצאה פרונטלית, כולל זמן לשאלות ושיח</b></div>
+            <div><span>משך</span><b>כשעה, כולל שאלות</b></div>
           </div>
           <a href="#contact-anchor" class="btn btn-gold">לתיאום הרצאה</a>
         </div>
@@ -901,6 +918,47 @@ body.training-page{ --accent: #7C9CD6; --accent-light:#A9C1E6; --accent-dim:#3A4
           <span class="occ-pill">ימי גיבוש והכשרה</span>
           <span class="occ-pill">אירועי HR ורווחה</span>
           <span class="occ-pill">כנסי הנהלה ומנהלים</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section tight" style="border-top:1px solid var(--line);">
+      <div class="section-inner">
+        <span class="eyebrow">הרצאה נוספת — לצוותי מכירות</span>
+        <h2 style="font-size:1.9rem; color:var(--white); margin-bottom:4px;">המכירה מתחילה מהראש</h2>
+        <div class="rule"></div>
+        <div class="card reveal lecture2">
+          <div>
+            <h3>סדנת מכירות מעשית, מותאמת לארגון</h3>
+            <p>הרצאה־סדנה לצוותי מכירות, שנבנית בהתאמה אישית לחברה ולמוצר. אביב מביא את הניסיון של שנים בשטח — מעגלות מוצרי ים המלח ועד ניהול מכירות ששבר שיאי חברה — ומחבר בין הראש של איש המכירות לבין התוצאות שלו.</p>
+            <div class="meta-row">
+              <div><span>קהל יעד</span><b>צוותי מכירות ומנהלי מכירות</b></div>
+              <div><span>משך</span><b>2–3 שעות</b></div>
+              <div><span>פורמט</span><b>פרונטלי, בהתאמה לחברה</b></div>
+            </div>
+          </div>
+          <ul>
+            <li><b>עקרונות המכירה</b> — היסודות שכל איש מכירות צריך לשלוט בהם.</li>
+            <li><b>רגש בשיחת מכירה</b> — איך יוצרים חיבור אמיתי עם הלקוח.</li>
+            <li><b>טיפול בהתנגדויות</b> — להפוך את ה״לא״ לתחילת השיחה.</li>
+            <li><b>מיינדסט של מוכר</b> — כי המכירה באמת מתחילה מהראש.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="section tight" style="border-top:1px solid var(--line);">
+      <div class="section-inner">
+        <span class="eyebrow">לראות ולשמוע</span>
+        <h2 style="font-size:1.9rem; color:var(--white); margin-bottom:16px;">אביב בוידאו</h2>
+        <div class="video-grid wide reveal-stagger">
+          <div class="video-card wide reveal-item"><iframe src="https://www.youtube.com/embed/SJwHrTWsNEA" title="פודקאסט — סיפור החיים המלא" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+          <div class="video-card wide reveal-item"><iframe src="https://www.youtube.com/embed/EfV-ZepvaVo" title="סרטון קצר" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+          <div class="video-card wide reveal-item"><iframe src="https://www.youtube.com/embed/-dCAYyj0vrg" title="קטע מהרצאה" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+        </div>
+        <div class="cp-strip reveal" style="margin-top:34px;">
+          <p>אביב מופיע גם בקטלוג המרצים של <b>נקודת התוכן</b></p>
+          <a href="https://contentpoint.co.il/speaker/aviv-ben-israel/" target="_blank" rel="noopener">לעמוד המרצה ←</a>
         </div>
       </div>
     </div>
