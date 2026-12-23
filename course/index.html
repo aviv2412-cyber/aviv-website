@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>המכירה מתחילה מהראש</title>
+<meta name="description" content="הקורס הדיגיטלי של אביב בן ישראל: 42 שיעורים קצרים וחוברת עבודה.">
+<link rel="canonical" href="https://www.avivbenisrael.co.il/course">
+<meta property="og:title" content="המכירה מתחילה מהראש">
+<meta property="og:description" content="הקורס הדיגיטלי של אביב בן ישראל: 42 שיעורים קצרים וחוברת עבודה.">
+<meta property="og:image" content="https://www.avivbenisrael.co.il/course/share.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/course/fonts.css">
+<style>
+/* true black + the logo's gold; the gold becomes a full field once, for Aviv's own story */
+:root{color-scheme:dark;--black:#000;--gold:#e9be62;--ink:#f6f1e7;--soft:#b9b0a1;--line:#3a3226;--red:#ff9a7a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--black)}
+body{margin:0;background:var(--black);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:'Frank Ruhl Libre','Times New Roman',serif;font-weight:800;line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,5.6vw,84px)}h2{font-size:clamp(34px,4.4vw,64px)}p{margin:0}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;background:var(--gold);color:#000;font:700 18px/1.2 Heebo,Arial,sans-serif;border:0;border-radius:4px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ffd985}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#stage{position:fixed;inset:0;z-index:0;pointer-events:none}
+#stage canvas{display:block;width:100%;height:100%}
+#stage img{display:none;position:absolute;bottom:0;left:4vw;height:88%;-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
+.flat #stage img{display:block}.flat #stage canvas{display:none}
+header{position:absolute;inset:0 0 auto;z-index:3;padding:20px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between}
+header img{height:52px;display:block}
+header a{color:var(--ink);text-underline-offset:6px;padding:12px 0}
+.act{position:relative;z-index:1;min-height:100svh;display:flex;align-items:center}
+.hero p{font-size:20px;max-width:23em;margin:26px 0 34px;color:var(--ink)}
+.hero .copy{width:min(600px,52%)}
+.hero .more{display:inline-block;margin-inline-start:22px;color:var(--ink);text-underline-offset:6px;padding:14px 0}
+@media(max-width:820px){
+ #stage img{left:50%;transform:translateX(-50%);height:auto;width:112%;top:8%;bottom:auto}
+ header{padding:12px 0}header img{height:42px}
+ .act{align-items:flex-end}
+ .act::before{content:"";position:absolute;inset:34% 0 0;background:linear-gradient(transparent,#000 42%);z-index:-1}
+ .act .copy{width:100%;padding-bottom:28px}
+ .hero p{font-size:17px;margin:14px 0 20px}.hero .btn{width:100%}.hero .more{margin:4px 0 0;display:block;text-align:center}
+}
+</style>
+<div id="stage" aria-hidden="true"><canvas></canvas><img alt=""></div>
+<header><div class="wrap"><img src="/course/logo.webp" alt="אביב בן ישראל"><a href="#join">לקורס</a></div></header>
+<main>
+<section class="act hero"><div class="wrap"><div class="copy">
+ <h1>אתה טוב במה שאתה עושה. אז למה קשה לך למכור?</h1>
+ <p>כי המכירה מתחילה מהראש. זה גם השם של הקורס הדיגיטלי שלי: 42 שיעורים קצרים וחוברת עבודה.</p>
+ <a class="btn" href="#join">אני רוצה לראות את הקורס</a><a class="more" href="#voice">קודם תגלה מה עוצר אותך</a>
+</div></div></section>
+
+<style>
+#voice .wrap{display:flex;justify-content:flex-end}
+#voice .copy{width:min(540px,48%)}
+.picks{display:grid;gap:0;margin:28px 0 0}
+.picks button{font:500 21px/1.3 Heebo,Arial,sans-serif;text-align:start;min-height:60px;padding:12px 0;background:none;color:var(--ink);border:0;border-top:1px solid var(--line);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.picks button:last-child{border-bottom:1px solid var(--line)}
+.picks button::after{content:"";flex:none;width:14px;height:14px;border:2px solid var(--gold);border-radius:50%}
+.picks button:hover{color:var(--gold)}
+.picks [aria-pressed=true]{color:var(--gold);font-weight:700}.picks [aria-pressed=true]::after{background:var(--gold)}
+#reply{min-height:116px;padding-top:22px;font-size:20px;line-height:1.5}
+#reply a{display:inline-block;color:var(--gold);font-size:17px;padding:8px 0;text-underline-offset:5px}
+@media(max-width:820px){#voice .copy{width:100%}#voice h2{font-size:30px}.picks{margin-top:16px}.picks button{min-height:50px;font-size:18px;padding:8px 0}#reply{font-size:17px;min-height:112px;padding-top:14px}}
+</style>
+<section class="act" id="voice"><div class="wrap"><div class="copy">
+ <h2>מה עובר לך בראש רגע לפני שאתה אומר מחיר?</h2>
+ <div class="picks" role="group" aria-label="בחר את המחשבה שלך"></div>
+ <div id="reply" aria-live="polite">תבחר מחשבה אחת, ותראה מה קורה לה.</div>
+</div></div></section>
+
+<style>
+.solid{position:relative;z-index:2;background:var(--black);padding:clamp(72px,10vw,140px) 0}
+.part{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px 48px;padding:38px 0;border-top:1px solid var(--line);align-items:start}
+.solid h2+.part{margin-top:56px}
+.part h3{font:800 clamp(28px,3vw,42px)/1.1 'Frank Ruhl Libre',serif;margin:0;color:var(--gold)}
+.part span{display:block;color:var(--soft);margin-top:8px}
+.part ul{list-style:none;margin:0;padding:0;columns:2;column-gap:36px}
+.part li{break-inside:avoid;padding:5px 0}
+@media(max-width:820px){.part{grid-template-columns:minmax(0,1fr);padding:28px 0}.solid h2+.part{margin-top:36px}}
+@media(max-width:480px){.part ul{columns:1}}
+</style>
+<section class="solid"><div class="wrap">
+ <h2>קודם הראש. אחר כך הטכניקה. ואז מחזיקים את זה.</h2>
+ <div class="part"><div><h3>המיינדסט</h3><span>חלק א׳, 11 שיעורים</span></div><ul><li>למה אנחנו מפחדים ממכירות</li><li>האם אני מרגיש ראוי להצלחה</li><li>להפוך את המילה שלך לזהב</li><li>בניית חזון ויעדים</li><li>הכוח של ניצחונות קטנים</li><li>תסכול במכירות</li></ul></div>
+ <div class="part"><div><h3>אומנות המכירה</h3><span>חלק ב׳, 24 שיעורים</span></div><ul><li>רושם ראשוני וכימיה</li><li>לידים חמים ולידים קרים</li><li>איך מגלים צורך רגשי</li><li>איך להציג מחיר</li><li>שאלת הסגירה</li><li>למצוא את ההתנגדות האמיתית</li></ul></div>
+ <div class="part"><div><h3>תחזוקת ההצלחה</h3><span>חלק ג׳, 7 שיעורים</span></div><ul><li>חשיבה אחראית מול קורבנית</li><li>ארבעת סוגי האנרגיה</li><li>השראה, מוטיבציה, פעולה</li><li>המרכיבים לביטחון עצמי</li><li>כספת הביטחון שלי</li><li>חוק המספרים הגדולים</li></ul></div>
+</div></section>
+
+<style>
+.story{position:relative;z-index:2;background:var(--gold);color:#120c02;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:clip}
+.story .txt{padding:clamp(56px,8vw,120px) max(20px,calc((100vw - 1240px)/2)) clamp(56px,8vw,120px) clamp(20px,5vw,72px);padding-inline:max(20px,calc((100vw - 1240px)/2)) clamp(20px,5vw,72px);align-self:center}
+.story p{margin-top:20px;font-size:19px;max-width:34em}
+.story blockquote{margin:32px 0 0;font:700 clamp(24px,2.5vw,34px)/1.25 'Frank Ruhl Libre',serif}
+.story img{width:100%;height:100%;min-height:620px;max-height:900px;object-fit:cover;object-position:50% 28%;display:block}
+@media(max-width:820px){.story{grid-template-columns:minmax(0,1fr)}.story img{order:-1;min-height:0;height:112vw}.story .txt{padding:40px 20px 56px}.story p{font-size:17px}}
+</style>
+<section class="story">
+ <div class="txt"><h2>אז מי זה המטורף הזה?</h2>
+ <p>אני אביב בן ישראל. אחרי השחרור מגולני יצאתי למכור בניו זילנד ובדרום אפריקה. שנה ושלושה חודשים, כמעט בלי הצלחה אחת. פוטרתי פעמיים.</p>
+ <p>ואז משהו התהפך. הפכתי לבעלים של חנויות יוקרה בדרום אפריקה, הדרכתי צוותי מכירות והקמתי מוקד מכירות בישראל. אחר כך עסקים שלי קרסו, והתחלתי מחדש.</p>
+ <blockquote>נפלתי, קמתי, ומה שלמדתי בדרך זה מה שאני מלמד אותך כאן.</blockquote></div>
+ <img src="/course/aviv.webp" alt="אביב בן ישראל יושב בכורסה ומחייך" loading="lazy">
+</section>
+
+<style>
+#join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 80px;align-items:start}
+#join .side p{font-size:20px;margin-top:22px;max-width:28em}
+#join .side .price{font:800 clamp(56px,7vw,104px)/1 'Frank Ruhl Libre',serif;color:var(--gold);margin-top:36px!important}
+#join .side .price+p{font-size:17px;margin-top:6px;color:var(--soft)}
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-weight:500}
+input:not([type=checkbox]){font:400 18px Heebo,Arial,sans-serif;height:58px;padding:0 16px;background:#15110a;color:var(--ink);border:1px solid #7d6b49;border-radius:4px;width:100%}
+input:focus{border-color:var(--gold)}[type=email],[type=tel]{direction:ltr;text-align:right}
+.ok{grid-template-columns:24px minmax(0,1fr);gap:12px;font-weight:400;font-size:15px;line-height:1.5;padding:6px 0}
+.ok input{width:24px;height:24px;margin:0;accent-color:var(--gold)}
+#msg{font-weight:500}#msg.bad{color:var(--red)}#msg:empty{display:none}#msg a{color:var(--gold)}
+form small{font-size:14px;color:var(--soft)}
+footer{position:relative;z-index:2;background:#000;border-top:1px solid var(--line);padding:26px 0;color:var(--soft);font-size:15px}
+@media(max-width:820px){#join .wrap{grid-template-columns:minmax(0,1fr)}#join .side .price{margin-top:22px}}
+</style>
+<section class="solid" id="join"><div class="wrap">
+ <div class="side"><h2>לאן לשלוח לך את הקישור?</h2>
+ <p>משאירים פרטים ועוברים ישר לעמוד הקורס. שם אפשר לקרוא הכול ולהחליט בשקט.</p>
+ <p class="price">597 ₪</p><p>תשלום חד פעמי</p></div>
+ <form id="lead" novalidate>
+  <label>שם<input id="name" name="name" autocomplete="name" required></label>
+  <label>מייל<input id="email" name="email" type="email" autocomplete="email" inputmode="email" required></label>
+  <label>טלפון נייד<input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+  <label class="ok"><input id="consent" name="consent" type="checkbox"><span>אני מאשר/ת לקבל מאביב בן ישראל תוכן, עדכונים והצעות שיווקיות במייל וב-SMS. אפשר להסיר בכל רגע.</span></label>
+  <button class="btn">לעמוד הקורס</button>
+  <div id="msg" role="status"></div>
+  <small>הפרטים נשמרים אצל אביב בן ישראל ומשמשים ליצירת קשר בנוגע לקורס.</small>
+ </form>
+</div></section>
+</main>
+<!-- The real Rav Messer form. The visible form above copies its values in here and presses its button. -->
+<div id="rav" hidden><script src="https://form2.ravpage.co.il/76f4aa56bc1fc3b5de05873af5e233c16B2B6296" charset="UTF-8"></script></div>
+<footer><div class="wrap">אביב בן ישראל, מאמן מכירות ומיינדסט</div></footer>
+
+<script src="/course/images.js"></script>
+<script src="/course/three.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const COURSE_URL='https://nivdigital.co.il/courses/%D7%9E%D7%9B%D7%99%D7%A8%D7%94-%D7%9E%D7%AA%D7%97%D7%99%D7%9C%D7%94-%D7%9E%D7%94%D7%A8%D7%90%D7%A9-%D7%90%D7%91%D7%99%D7%91-%D7%91%D7%9F-%D7%99%D7%A9%D7%A8%D7%90%D7%9C/';
+
+const VOICES=[
+ ['הוא יגיד לי לא','הפחד מדחייה כמעט אף פעם לא קשור ללקוח. הוא יושב אצלך, במקום עמוק יותר.','על זה עובדים בשיעור 2'],
+ ['אני לא מספיק טוב','ראויות נבנית כשאתה עומד בהבטחות שלך. בעיקר מול עצמך.','על זה עובדים בשיעור 5'],
+ ['אני אישמע דוחף','אם הלקוח עדיין בשיחה, הוא מעוניין. הוא פשוט עוד לא שוכנע.','על זה עובדים בשיעור 32'],
+ ['ומה אם זה יצליח?','כל שינוי באיך שאתה רואה את עצמך מעורר התנגדות. גם שינוי לטובה.','על זה עובדים בשיעור 2']];
+let scene3d=null;
+$('.picks').innerHTML=VOICES.map((v,i)=>`<button type="button" aria-pressed="false" data-i="${i}">${v[0]}</button>`).join('');
+$('.picks').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ document.querySelectorAll('.picks button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const v=VOICES[b.dataset.i];$('#reply').innerHTML=`${v[1]}<br><a href="#join">${v[2]}</a>`;scene3d?.burst(v[0])});
+
+$('#lead').addEventListener('submit',e=>{const f=e.target,m=$('#msg'),bad=t=>{e.preventDefault();m.className='bad';m.textContent=t};
+ const digits=f.phone.value.replace(/\D/g,'');
+ if(!f.elements.name.value.trim()){bad('חסר שם. איך קוראים לך?');f.elements.name.focus();return}
+ if(!/^\S+@\S+\.\S{2,}$/.test(f.email.value.trim())){bad('כתובת המייל לא נראית שלמה. צריך משהו כמו name@gmail.com');f.email.focus();return}
+ if(!/^(0|972)5\d{8}$/.test(digits)){bad('מספר הנייד צריך להתחיל ב-05 ולכלול 10 ספרות.');f.phone.focus();return}
+ e.preventDefault();
+ if(!f.consent.checked){bad('כדי שנוכל לשלוח לך את הפרטים, צריך לסמן את האישור.');f.consent.focus();return}
+ const rav=$('#rav form'),set=(n,v)=>{const i=rav.querySelector(`[name="fields[${n}]"]`);i.value=v;i.dispatchEvent(new Event('input',{bubbles:true}));i.dispatchEvent(new Event('change',{bubbles:true}))};
+ const stuck=()=>{m.className='bad';m.innerHTML=`הפרטים לא נשלחו. אפשר לנסות שוב, או לעבור <a href="${COURSE_URL}">לעמוד הקורס</a>`};
+ if(!rav){stuck();return}
+ set('13_Fixed',f.elements.name.value.trim());set('1_Fixed',f.email.value.trim());set('2_Fixed',digits.replace(/^972/,'0'));
+ m.className='';m.textContent='רגע, מעבירים אותך לעמוד הקורס...';
+ rav.querySelector('[type=submit]').click();setTimeout(stuck,12000)});
+
+/* ---------- 3D ---------- */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const flat=()=>{document.body.classList.add('flat');$('#stage img').src=IMG.portrait};
+try{scene3d=build()}catch(err){console.warn(err);flat()}
+
+function build(){
+ const T=THREE,cv=$('#stage canvas');
+ const R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:false,powerPreference:'high-performance'});
+ R.setPixelRatio(Math.min(devicePixelRatio,innerWidth<820?1.75:2));R.setClearColor(0,1);
+ const S=new T.Scene(),C=new T.PerspectiveCamera(30,1,.1,40);C.position.z=7;
+ const env=new T.Scene();   // studio softboxes, only seen as reflections in the gold
+ [[0,5,0,8,.3,4,'#fff1cf',5],[-6,1,2,.3,6,3,'#ffcf7a',4],[6,0,3,.3,4,2,'#ffffff',6],[0,-5,0,9,.3,9,'#3a1c05',1.2]].forEach(([x,y,z,a,b,c,col,k])=>{const m=new T.Mesh(new T.BoxGeometry(a,b,c),new T.MeshBasicMaterial({color:new T.Color(col).multiplyScalar(k)}));m.position.set(x,y,z);env.add(m)});
+ const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(env,.03).texture;
+ const gold=new T.MeshStandardMaterial({color:'#e9b44c',metalness:1,roughness:.24});
+
+ const W=2.2,H=W*977/1100,Z=.72,world=new T.Group(),head=new T.Group();S.add(world);world.add(head);
+ const L=new T.TextureLoader(),color=L.load(IMG.portrait,ready),depth=L.load(IMG.depth,ready);
+ color.anisotropy=4;[color,depth].forEach(t=>{t.generateMipmaps=false;t.minFilter=T.LinearFilter});
+ const U={uC:{value:color},uD:{value:depth},uZ:{value:Z},uShow:{value:0},uLight:{value:new T.Vector2(.3,.4)},uT:{value:0},uMix:{value:0},uBlow:{value:0},uPx:{value:1}};
+ const noise=`float h(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5);}float n2(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}`;
+ const face=new T.Mesh(new T.PlaneGeometry(W,H,260,230),new T.ShaderMaterial({uniforms:U,transparent:true,
+  vertexShader:`uniform sampler2D uD;uniform float uZ;varying vec2 v;varying vec3 vn;
+   float d(vec2 p){return texture2D(uD,p).r;}
+   void main(){v=uv;vec2 e=vec2(.006,0.);float z=d(uv);
+    vn=normalize(vec3((d(uv-e.xy)-d(uv+e.xy))*uZ/(2.*.006*${W.toFixed(2)}),(d(uv-e.yx)-d(uv+e.yx))*uZ/(2.*.006*${H.toFixed(2)}),1.));
+    gl_Position=projectionMatrix*modelViewMatrix*vec4(position.xy,(z-.55)*uZ,1.);}`,
+  fragmentShader:`uniform sampler2D uC;uniform float uShow;uniform vec2 uLight;varying vec2 v;varying vec3 vn;${noise}
+   void main(){vec4 c=texture2D(uC,v);float a=smoothstep(.35,.92,c.a)*smoothstep(0.,.2,v.y)*smoothstep(0.,.07,v.x)*smoothstep(1.,.93,v.x);
+    float k=n2(v*26.)*.6+n2(v*90.)*.4;float s=uShow*1.25-k;a*=smoothstep(0.,.12,s);if(a<.02)discard;
+    float edge=(1.-smoothstep(0.,.2,s))*step(uShow,.99);
+    vec3 l=normalize(vec3(uLight,.55));float side=max(dot(normalize(vn),l),0.)-l.z;
+    vec3 col=c.rgb*(1.+.35*side)+vec3(.95,.62,.2)*pow(1.-vn.z,1.6)*max(side+.15,0.)*.5+vec3(1.,.72,.28)*edge*.9;
+    gl_FragColor=vec4(col,a);}`}));
+ head.add(face);
+
+ const small=innerWidth<820,N=small?15000:30000,uv=new Float32Array(N*2),rnd=new Float32Array(N*3);
+ for(let i=0;i<N;i++){uv[i*2]=Math.random();uv[i*2+1]=Math.random();for(let j=0;j<3;j++)rnd[i*3+j]=Math.random()*2-1}
+ const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(new Float32Array(N*3),3));pg.setAttribute('uv',new T.BufferAttribute(uv,2));pg.setAttribute('r',new T.BufferAttribute(rnd,3));
+ const dust=new T.Points(pg,new T.ShaderMaterial({uniforms:U,transparent:true,depthWrite:false,blending:T.AdditiveBlending,
+  vertexShader:`uniform sampler2D uD,uC;uniform float uZ,uMix,uBlow,uT,uPx,uShow;attribute vec3 r;varying float a;
+   void main(){vec4 c=texture2D(uC,uv);float z=texture2D(uD,uv).r;
+    vec3 p=vec3((uv.x-.5)*${W.toFixed(2)},(uv.y-.5)*${H.toFixed(3)},(z-.55)*uZ+.01);
+    float m=clamp(uMix*1.5-(r.x*.5+.5)*.5,0.,1.);m=1.-pow(1.-m,3.);
+    float an=r.x*9.+(1.-m)*3.4;vec3 far=vec3(cos(an)*(1.6+r.y),r.z*1.9,sin(an)*(1.6+r.y));
+    vec3 q=mix(far,p,m);
+    q+=(normalize(vec3(p.xy-vec2(0.,.25),.5))*(.5+abs(r.y))+r*.35)*uBlow;
+    q+=vec3(sin(uT*.5+r.x*9.),cos(uT*.4+r.y*9.),0.)*.03*(1.-m+uBlow);
+    float lum=dot(c.rgb,vec3(.3,.6,.1));a=smoothstep(.5,.95,c.a)*smoothstep(.02,.22,uv.y)*(.16+lum*1.1)*(1.-.985*uShow);
+    vec4 mv=modelViewMatrix*vec4(q,1.);gl_Position=projectionMatrix*mv;gl_PointSize=uPx*(1.3+abs(r.z)*1.7)*7./-mv.z;}`,
+  fragmentShader:`varying float a;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4(vec3(1.,.74,.32),a*smoothstep(.5,.1,d));}`}));
+ dust.frustumCulled=false;head.add(dust);
+
+ /* the ring: the logo's swoosh, carrying the thoughts round his head, with the logo's star leading */
+ const ring=new T.Group(),r0=1.2,hb=.17;ring.rotation.set(.36,0,-.13);ring.position.set(0,.16,-.02);world.add(ring);
+ const tc=document.createElement('canvas');tc.width=4096;tc.height=112;const tx=tc.getContext('2d');
+ const tOut=new T.CanvasTexture(tc),tIn=new T.CanvasTexture(tc);[tOut,tIn].forEach(t=>{t.colorSpace=T.SRGBColorSpace;t.wrapS=T.RepeatWrapping;t.anisotropy=8;t.generateMipmaps=false;t.minFilter=T.LinearFilter});tIn.repeat.x=-1;
+ const words=list=>{tx.fillStyle='#070501';tx.fillRect(0,0,4096,112);tx.fillStyle='#f3cd7a';tx.direction='rtl';tx.textAlign='center';tx.textBaseline='middle';tx.font="700 66px 'Frank Ruhl Libre',serif";
+  const n=list.length;list.forEach((w,i)=>tx.fillText(w,4096-(i+.5)*4096/n,60));tOut.needsUpdate=tIn.needsUpdate=true};
+ const all=[...VOICES,...VOICES].map(v=>v[0]);words(all);document.fonts?.load("700 66px 'Frank Ruhl Libre'",'הוא').then(()=>words(cur));let cur=all;
+ const band=new T.CylinderGeometry(r0,r0,hb,160,1,true);
+ ring.add(new T.Mesh(band,new T.MeshBasicMaterial({map:tOut,side:T.FrontSide})),new T.Mesh(band,new T.MeshBasicMaterial({map:tIn,side:T.BackSide,color:'#8d8d8d'})));
+ [hb/2,-hb/2].forEach(y=>{const t=new T.Mesh(new T.TorusGeometry(r0,.011,10,200),gold);t.rotation.x=Math.PI/2;t.position.y=y;ring.add(t)});
+ const sh=new T.Shape();for(let i=0;i<10;i++){const a=Math.PI/2+i*Math.PI/5,q=i%2?.05:.12;sh[i?'lineTo':'moveTo'](Math.cos(a)*q,Math.sin(a)*q)}
+ const star=new T.Mesh(new T.ExtrudeGeometry(sh,{depth:.03,bevelEnabled:true,bevelSize:.012,bevelThickness:.022,bevelSegments:3}),gold);ring.add(star);
+ const gc=document.createElement('canvas');gc.width=gc.height=128;{const g=gc.getContext('2d'),q=g.createRadialGradient(64,64,0,64,64,64);q.addColorStop(0,'rgba(255,214,130,.75)');q.addColorStop(.3,'rgba(255,180,70,.2)');q.addColorStop(1,'rgba(255,170,60,0)');g.fillStyle=q;g.fillRect(0,0,128,128)}
+ const glow=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(gc),blending:T.AdditiveBlending,depthWrite:false}));glow.scale.setScalar(.75);ring.add(glow);
+
+ let vw,vh,phone,loaded=0,t0=0,blowAt=-9,next=null;const ptr={x:0,y:0,sx:0,sy:0};
+ function size(){const w=innerWidth,h=$('#stage').clientHeight;phone=w<=820;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix();vh=2*Math.tan(Math.PI/12)*7;vw=vh*C.aspect;U.uPx.value=R.getPixelRatio()*(h/900+.35)}
+ addEventListener('resize',size);size();
+ function ready(){if(++loaded===2){t0=performance.now()/1000}}
+ addEventListener('pointermove',e=>{ptr.x=e.clientX/innerWidth*2-1;ptr.y=e.clientY/innerHeight*2-1},{passive:true});
+ const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+ function draw(now){
+  const t=now-t0,on=loaded===2;U.uT.value=now;
+  const inM=calm?1:Math.min(1,Math.max(0,t/2.1));let show=calm?1:ease((t-1.35)/1.1),blow=0;
+  const b=now-blowAt;if(b<1.9){blow=b<.45?ease(b/.45):1-ease((b-.45)/1.2);show=Math.min(show,1-blow);if(next&&b>.35){cur=next;words(cur);next=null}}
+  U.uMix.value=on?inM:0;U.uShow.value=on?show:0;U.uBlow.value=blow;
+  ptr.sx+=(ptr.x-ptr.sx)*.06;ptr.sy+=(ptr.y-ptr.sy)*.06;
+  const sc=ease(Math.min(1,scrollY/innerHeight)),sway=calm?0:Math.sin(now*.55)*(phone?.13:.06);
+  let s,x,y;
+  if(phone){s=vw*1.1/W;x=0;y=vh/2-vh*.085-s*H/2-sc*vh*.02;s*=1-.1*sc}
+  else{s=vh*.93/H;const far=vw*.285;x=-far+2*far*sc;y=-vh*.035}
+  world.scale.setScalar(s);ring.position.y=phone?-.1:.08;world.position.set(x,y,0);
+  head.rotation.y=ptr.sx*.24+sway+(phone?0:.16-.34*sc);head.rotation.x=ptr.sy*.09;
+  ring.rotation.y=ptr.sx*.05;ring.scale.setScalar(on?ease((t-.9)/1.3)*.999+.001:.001);if(calm)ring.scale.setScalar(1);
+  const sp=calm?0:now*.028;tOut.offset.x=-sp;tIn.offset.x=sp;
+  const a=calm?.9:now*.42+.6;star.position.set(Math.sin(a)*r0,hb*.95,Math.cos(a)*r0);star.rotation.set(-.36,calm?.4:Math.sin(now*.9)*.75,.13);glow.position.copy(star.position);
+  U.uLight.value.set(.25+ptr.sx*.9,.35-ptr.sy*.6);
+  R.render(S,C)}
+ let live=true;
+ new IntersectionObserver(es=>{live=es.some(e=>e.isIntersecting)||scrollY<innerHeight*2;}).observe($('#voice'));
+ const loop=()=>{requestAnimationFrame(loop);if(live&&!window.__hold&&scrollY<innerHeight*2.1)draw(performance.now()/1000)};loop();
+ cv.addEventListener('webglcontextlost',flat);
+ window.__draw=draw;window.__t0=()=>t0;
+ return{burst(w){if(calm){cur=Array(8).fill(w);words(cur);return}blowAt=performance.now()/1000;next=Array(7).fill(w)}}
+}
+}
+</script>
+</body>
+</html>
